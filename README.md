@@ -11,14 +11,16 @@ In **PowerShell** (Startmenü → „PowerShell“) eingeben:
 irm https://github.com/timelesstalesclassics/ifcviewer-windows/releases/latest/download/installieren.ps1 | iex
 ```
 
-Das Skript lädt die neueste Version, prüft ihre SHA-256-Prüfsumme und legt sie nach
-`%LOCALAPPDATA%\Programs\IFC Viewer` – mit Startmenü-Eintrag, „Öffnen mit“ für .ifc-Dateien
+Das Skript lädt die neueste Version, prüft die Prüfsummen gegen das Manifest des Releases und legt
+sie nach `%LOCALAPPDATA%\Programs\IFC Viewer` (je Version ein eigener Ordner) – mit Startmenü-Eintrag, „Öffnen mit“ für .ifc-Dateien
 und Eintrag unter *Einstellungen → Apps* (dort auch entfernen). Ist Claude Desktop installiert,
 fragt es, ob der IFC Viewer dort als Verbindung eingetragen werden soll.
 
 **Updates:** in der App **?** (oder F1) → „Nach Updates suchen“ → „Jetzt aktualisieren“ →
-„Neu starten“. Die App lädt nur nach Klick, prüft die Prüfsumme und tauscht sich selbst aus.
-Das Skript oben kann jederzeit erneut laufen.
+„Neu starten“. Die App lädt nur nach Klick und spielt nur Versionen mit gültiger Signatur des
+Herausgebers ein (signiertes Manifest). Jede Version liegt in einem eigenen Ordner; „Zurück auf …“
+schaltet auf die vorige. Während eine Fräse (Saalburg) ein Programm abarbeitet, wird nichts
+eingespielt. Das Skript oben kann jederzeit erneut laufen. **Lizenz:** in der Hilfe unten.
 
 Die `ifcviewer.exe` lässt sich auch direkt herunterladen und starten; Windows SmartScreen warnt
 dann, weil das Programm nicht signiert und selten geladen ist. Über das Skript kommt keine Warnung.
