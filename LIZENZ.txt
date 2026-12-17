@@ -1,0 +1,43 @@
+IFC Viewer - Lizenz (Freeware)
+
+Copyright (c) 2026 timelesstalesclassics. Alle Rechte vorbehalten.
+
+1. Nutzung
+   Sie dürfen IFC Viewer kostenlos nutzen, privat und gewerblich, auf beliebig vielen
+   eigenen Geräten.
+
+2. Weitergabe
+   Bitte geben Sie IFC Viewer nicht selbst weiter, sondern verweisen Sie auf die offizielle
+   Bezugsquelle: https://github.com/timelesstalesclassics/ifcviewer-windows
+   Nur dort gibt es die geprüfte, signierte Fassung mit Updates.
+
+3. Keine Veränderung
+   Sie dürfen IFC Viewer nicht verändern, nicht zurückübersetzen (dekompilieren,
+   disassemblieren) und keine abgeleiteten Fassungen verbreiten - soweit das Gesetz dies
+   nicht ausdrücklich erlaubt.
+
+4. Fremde Bestandteile
+   IFC Viewer enthält Bestandteile anderer Urheber. Für sie gelten deren Lizenzen, siehe
+   DRITTANBIETER.txt. Diese Lizenz schränkt Ihre Rechte daraus nicht ein.
+
+5. Keine Gewähr
+   IFC Viewer wird ohne Gewähr bereitgestellt, so wie es ist. Gehaftet wird nur im
+   gesetzlich zwingenden Umfang, insbesondere bei Vorsatz und grober Fahrlässigkeit sowie
+   bei Verletzung von Leben, Körper oder Gesundheit.
+
+6. Alle Rechte, die hier nicht ausdrücklich eingeräumt werden, bleiben vorbehalten.
+
+
+------------------------------------------------------------------------------------------
+IFC Viewer - Licence (freeware), short English version
+
+Copyright (c) 2026 timelesstalesclassics. All rights reserved.
+
+You may use IFC Viewer free of charge, for private and commercial purposes, on any number
+of your own devices. Please do not redistribute it yourself; refer to the official source
+instead: https://github.com/timelesstalesclassics/ifcviewer-windows . You may not modify, decompile or disassemble it, or
+distribute derived versions, except where the law expressly permits this. Third-party
+components are subject to their own licences (see DRITTANBIETER.txt); this licence does not
+restrict your rights under them. IFC Viewer is provided "as is", without warranty; liability
+is limited to the extent permitted by law. All rights not expressly granted are reserved.
+The German version above is the governing one.
